@@ -20,3 +20,4 @@ print(
     f"Je kan je antwoord BEHOUDEN, VERBETEREN MET AI of je kan het laten  HERSCHRIJVEN EN AANVULLEN."
 )
 keuze = input()
+print("verwerken antwoord")
