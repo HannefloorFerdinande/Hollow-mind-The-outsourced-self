@@ -14,9 +14,9 @@
     
 ## Definition
 
-* User testing wave 1 (N=x)
+* User testing wave 1 (N=10)
   * [Protocol](./user_test_protocol_wave1.pdf)
-  * [Rapport](url)
+  * [Rapport](./User_feedback_rapport_wave1.pdf)
     
 * User testing wave 2 (N=x)
   * [Protocol](url)
