@@ -2,7 +2,7 @@
 
 # Noot inzake het gebruik van AI
 
-Voor dit project werd voornamelijk gebruikgemaakt van ChatGPT als ondersteunend hulpmiddel tijdens verschillende fases van het ontwerpproces.
+Voor dit project werd voornamelijk gebruikgemaakt van [ChatGPT](https://chatgpt.com/) als ondersteunend hulpmiddel tijdens verschillende fases van het ontwerpproces.
 
 Tijdens de developfase werd ChatGPT ingezet bij het ontwikkelen van de testen en de bijbehorende slideshows. Het hielp bij het verkennen en uittesten van verschillende websites en tools door uitleg te geven over de werking ervan en ondersteuning te bieden bij vragen en problemen. Hierdoor kon efficiënter gezocht worden naar geschikte mogelijkheden om de testen en slideshows uit te werken.
 

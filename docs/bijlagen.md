@@ -7,7 +7,8 @@
 * Literatuuronderzoek (N=10)
   * [Protocol](./Protocol_literatuur_onderzoek.pdf)
   * [Rapport](./Rapport_literatuuronderzoek.pdf)
-    
+  * [Script](./Overzicht script.pdf)
+  
 * Interviews (N=10)
   * [Protocol](./protocol%20focus%20group.pdf)
   * [Rapport](./Rapport_focus_group.pdf)
