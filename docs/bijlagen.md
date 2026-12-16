@@ -18,7 +18,7 @@
   * [Protocol](./user_test_protocol_wave1.pdf)
   * [Rapport](./User_feedback_rapport_wave1.pdf)
     
-* User testing wave 2 (N=x)
+* User testing wave 2 (N=10)
   * [Protocol](url)
   * [Rapport](url)
 
