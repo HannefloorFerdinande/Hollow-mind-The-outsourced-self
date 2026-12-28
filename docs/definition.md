@@ -8,13 +8,13 @@ Tijdens deze fase onderzochten we hoe we gebruikers bewust kunnen maken van hun 
 
 We wilden achterhalen welke conceptuele richting het meeste potentieel had en op welke manier we gebruikers het best met de AI konden laten communiceren. Daarbij stonden volgende vragen centraal:
 
-Welke vorm van interactie maakt de meeste indruk op de gebruiker?
+* Welke vorm van interactie maakt de meeste indruk op de gebruiker?
 
-Hoe kunnen we gebruikers persoonlijk betrekken bij de ervaring?
+* Hoe kunnen we gebruikers persoonlijk betrekken bij de ervaring?
 
-Welke communicatievorm zorgt voor de meest natuurlijke en betekenisvolle interactie?
+* Welke communicatievorm zorgt voor de meest natuurlijke en betekenisvolle interactie?
 
-Hoe kunnen we gebruikers aanzetten tot reflectie over hun dagelijkse AI-gebruik?
+* Hoe kunnen we gebruikers aanzetten tot reflectie over hun dagelijkse AI-gebruik?
 
 Om deze vragen te beantwoorden, organiseerden we twee testwaves met telkens ongeveer tien deelnemers.
 ## Materiaal & methoden
@@ -36,11 +36,11 @@ We verfijnden de AI-prompt totdat de antwoorden de gewenste toon en inhoud hadde
 
 Vervolgens testten we drie communicatiemethodes:
 
-Een telefoontoestel waarmee de gebruiker een gesprek voert met de AI.
+1) Een telefoontoestel waarmee de gebruiker een gesprek voert met de AI.
 
-Een gesprek waarbij de AI via een luidspreker communiceert.
+2) Een gesprek waarbij de AI via een luidspreker communiceert.
 
-Een oortje waarmee de AI rechtstreeks tegen de gebruiker praat.
+3) Een oortje waarmee de AI rechtstreeks tegen de gebruiker praat.
 
 We vergeleken deze methodes op basis van de gebruikerservaring en hun vermogen om de boodschap over te brengen. Op basis van deze tests kozen we uiteindelijk voor het telefoontoestel.
 
@@ -70,17 +70,17 @@ De testwaves maakten duidelijk dat de impact van de installatie niet alleen afha
 
 De belangrijkste ontwerpkeuzes die uit het onderzoek voortkomen, zijn:
 
-De installatie vertrekt vanuit een herkenbare dagelijkse situatie.
+* De installatie vertrekt vanuit een herkenbare dagelijkse situatie.
 
-De gebruiker krijgt zelf controle over de mate waarin AI wordt ingeschakeld.
+* De gebruiker krijgt zelf controle over de mate waarin AI wordt ingeschakeld.
 
-De gevolgen van gebruikerskeuzes worden zichtbaar gemaakt.
+* De gevolgen van gebruikerskeuzes worden zichtbaar gemaakt.
 
-De AI communiceert zonder een noodzakelijk menselijk gezicht.
+* De AI communiceert zonder een noodzakelijk menselijk gezicht.
 
-De installatie geeft na elke handeling duidelijke en tijdige feedback.
+* De installatie geeft na elke handeling duidelijke en tijdige feedback.
 
-De telefoon wordt gebruikt als communicatiemiddel voor de AI-interactie.
+* De telefoon wordt gebruikt als communicatiemiddel voor de AI-interactie.
 
 Deze inzichten worden meegenomen in de verdere ontwikkeling van de installatie en vormen een basis om de bestaande design requirements verder aan te scherpen.
 
